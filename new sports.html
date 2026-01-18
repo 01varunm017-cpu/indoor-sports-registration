@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Srinivas University ICIS - Indoor Sports Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #cfd9df, #e2ebf0);
+        }
+
+        .container {
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        h1, h3 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .checkbox-group {
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #34495e;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2c3e50;
+        }
+    </style>
+
+    <script>
+        function showMessage() {
+            alert("🎉 Registration Successful! All the best for the Indoor Sports Event.");
+        }
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Srinivas University – ICIS</h1>
+    <h3>Indoor Sports Event Registration</h3>
+
+    <form onsubmit="showMessage()">
+        <label>Student Name</label>
+        <input type="text" required>
+
+        <label>Register Number</label>
+        <input type="text" required>
+
+        <label>Department</label>
+        <input type="text" required>
+
+        <label>Gender</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Select Indoor Sports</label>
+        <div class="checkbox-group">
+            <input type="checkbox"> Chess <br>
+            <input type="checkbox"> Carrom <br>
+            <input type="checkbox"> Table Tennis <br>
+            <input type="checkbox"> Badminton <br>
+            <input type="checkbox"> Yoga <br>
+            <input type="checkbox"> Arm Wrestling
+        </div>
+
+        <label>Mobile Number</label>
+        <input type="tel" required>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
